@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f4f7fa;
+  color: #333;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.upload-section, #questions-section, #question-details {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.btn {
+  background: #4a90e2;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.btn:hover {
+  background: #357ab8;
+}
+
+.hidden {
+  display: none;
+}
+
+#questions-list {
+  list-style: none;
+  padding: 0;
+}
+#questions-list li {
+  padding: 8px;
+  margin: 5px 0;
+  background: #eaf1fb;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#questions-list li:hover {
+  background: #d0e1fa;
+}
+
+.images-container {
+  display: flex;
+  gap: 20px;
+}
+
+.preview-img {
+  max-width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin: 5px;
+}
+
+.rubric-output {
+  margin-top: 15px;
+  padding: 15px;
+  background: #f0f9f0;
+  border-left: 5px solid #4caf50;
+  white-space: pre-wrap;
+  border-radius: 8px;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rubrics Automation Service</title>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>📘 Rubrics Automation Service</h1>
+
+      <!-- Upload Section -->
+      <section class="upload-section">
+        <h2>Upload PDFs</h2>
+        <form id="upload-form" enctype="multipart/form-data">
+          <label
+            >Question Paper:
+            <input
+              type="file"
+              id="question-paper"
+              accept="application/pdf"
+              required /></label
+          ><br />
+          <label
+            >Rubrics:
+            <input
+              type="file"
+              id="rubrics"
+              accept="application/pdf"
+              required /></label
+          ><br />
+          <label
+            >Solutions:
+            <input
+              type="file"
+              id="solutions"
+              accept="application/pdf"
+              required /></label
+          ><br />
+          <button type="submit" class="btn">Evaluate</button>
+        </form>
+      </section>
+
+      <!-- Questions List -->
+      <section id="questions-section" class="hidden">
+        <h2>Questions</h2>
+        <ul id="questions-list"></ul>
+      </section>
+
+      <!-- Question Details -->
+      <section id="question-details" class="hidden">
+        <h2 id="question-title"></h2>
+        <p id="question-text"></p>
+        <div class="images-container">
+          <div>
+            <h3>Rubric Images</h3>
+            <div id="rubric-images"></div>
+          </div>
+          <div>
+            <h3>Solution Images</h3>
+            <div id="solution-images"></div>
+          </div>
+        </div>
+        <button id="generate-rubric-btn" class="btn">Generate Rubric</button>
+        <div id="rubric-output" class="rubric-output"></div>
+      </section>
+    </div>
+
+    <script src="/static/js/app.js?v=20250922-1" defer></script>
+  </body>
+</html>

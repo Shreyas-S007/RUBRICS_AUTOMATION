@@ -1,0 +1,15 @@
+myenv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Data artifacts
+/data/input/
+/data/temp/
+/data/master.json

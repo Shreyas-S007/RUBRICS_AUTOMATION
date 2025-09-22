@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pymupdf
+pillow
+google-generativeai
+python-multipart
+jinja2
+python-dotenv
+PyPDF2
+typing_extensions
+aiofiles
